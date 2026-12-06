@@ -32,7 +32,7 @@
     "eslint": "10.16.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "tinyexec": "1.4.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
