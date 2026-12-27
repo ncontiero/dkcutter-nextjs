@@ -85,7 +85,7 @@
     "lint-staged": "17.7.0",
     "nano-staged": "1.0.2",
     "postcss": "8.5.35",
-    "prisma": "7.10.1",
+    "prisma": "8.0.1",
     "shadcn": "4.24.1",
     "tailwindcss": "4.3.5",
     "trigger.dev": "4.9.9",
