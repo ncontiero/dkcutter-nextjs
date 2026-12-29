@@ -6,7 +6,7 @@ const pkgManagersDefaultVersions: Record<PackageManager, string> = {
   npm: "npm@12.0.2",
   pnpm: "pnpm@12.4.1",
   yarn: "yarn@4.18.0",
-  bun: "bun@1.4.2",
+  bun: "bun@1.5.0",
 };
 
 export async function getPkgManagerVersion(packageManager: PackageManager) {
